@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Media Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <button class="back">←</button>
+</header>
+
+<!-- SCREENS -->
+<main>
+
+<!-- PHOTOS -->
+<section id="photos" class="screen active">
+  <div class="grid">
+    <img src="https://picsum.photos/300/400?1">
+    <img src="https://picsum.photos/300/250?2">
+    <img src="https://picsum.photos/300/350?3">
+    <img src="https://picsum.photos/300/300?4">
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section id="videos" class="screen">
+  <div class="grid video">
+    <div class="video-item">▶</div>
+    <div class="video-item">▶</div>
+    <div class="video-item">▶</div>
+  </div>
+</section>
+
+<!-- AUDIO -->
+<section id="audio" class="screen">
+  <h3>Yesterday</h3>
+
+  <div class="audio-item">
+    <img src="https://i.pravatar.cc/100">
+    <div>
+      <b>Natasha Blacks</b>
+      <div class="wave"></div>
+    </div>
+    <span>10:45 AM</span>
+  </div>
+
+  <h3>Today</h3>
+
+  <div class="audio-item">
+    <img src="https://i.pravatar.cc/100">
+    <div>
+      <b>Natasha Blacks</b>
+      <div class="wave"></div>
+    </div>
+    <span>06:30 PM</span>
+  </div>
+</section>
+
+<!-- DOCUMENTS -->
+<section id="docs" class="screen">
+  <h3>Documents</h3>
+
+  <div class="doc-item">
+    📄 2 Documents <small>2.6 MB</small>
+    <span>10:45 AM</span>
+  </div>
+
+  <div class="doc-item">
+    📄 1 Document <small>1.4 MB</small>
+    <span>01:00 PM</span>
+  </div>
+</section>
+
+</main>
+
+<!-- BOTTOM BAR -->
+<nav class="bottom-bar">
+  <button onclick="showScreen('photos')">📷<br>Photos</button>
+  <button onclick="showScreen('videos')">🎥<br>Videos</button>
+  <button onclick="showScreen('audio')">🎵<br>Audio</button>
+  <button onclick="showScreen('docs')">📄<br>Docs</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
